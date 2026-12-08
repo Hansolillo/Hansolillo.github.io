@@ -3,132 +3,182 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Diego Salas · Proyectos</title>
+<title>Justo Serigrafía</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* VOICE: claro y profesional, de alguien que construye y entrega.
-   IDEA: hoja de proyectos de un estudio: cada trabajo con su pantalla, qué resolvió y con qué.
-   PICTURE: tres ventanas de navegador encimadas (menú de pizzería, curva de predicción, comparador).
-   COLOUR and TYPE: blanco, negro, bermellón #ff4a1c como única masa de color; Sofia Sans Condensed 800 + Instrument Sans.
-   LAYOUT: encabezado con ventanas, proyectos en filas, servicios y precios, contacto. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#141414,#f4f1ee);--mute:light-dark(#5d5d5d,#b3ada8);--line:light-dark(#e6e6e6,#2d2623);--soft:light-dark(#f5f5f5,#1d1714);--red:#ff4a1c;--red2:light-dark(#d93a10,#ff6a42)}
+/* VOICE: taller del Centro, directo y orgulloso de su oficio.
+   IDEA: una impresión de serigrafía: tintas planas que se enciman con registro un poco corrido.
+   PICTURE: playera grande impresa en tres tintas que se sobreponen, con marco de bastidor.
+   COLOUR and TYPE: papel blanco, tinta negra, cian, magenta y amarillo de serigrafía; Anton + Work Sans.
+   LAYOUT: barra, playera y título, servicios, cotizador por WhatsApp, trabajos, visítanos, pie. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121212);--ink:light-dark(#141414,#f2f0ea);--mute:light-dark(#5c5a55,#b0aea7);--line:light-dark(#e4e1da,#2e2d2a);--soft:light-dark(#f1eee7,#1c1b19);--c:#00a0dc;--m:#e2007a;--y:#ffd200;--wa:#1a8f4c}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:"Sofia Sans Condensed",sans-serif;font-weight:800;line-height:1.05;margin:0;text-wrap:balance}
-h1{font-size:clamp(40px,6vw,52px)}h2{font-size:clamp(32px,4vw,42px)}h3{font-size:28px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.01em}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(30px,4vw,40px)}h3{font-size:22px}
 a{color:inherit}
-.band{padding:clamp(32px,5vw,72px) max(5vw,16px)}
-.wrap{max-width:1120px;margin:0 auto}
-.top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:center}
-.lead{font-size:18px;color:var(--mute);max-width:44ch;margin:16px 0 24px}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 20px;border-radius:8px;font:600 16px "Instrument Sans",sans-serif;text-decoration:none;border:2px solid var(--ink)}
-.btn.fill{background:var(--red);border-color:var(--red);color:#fff}
-.btn:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:10px max(5vw,16px)}
+.logo{font:400 26px Anton,sans-serif;text-decoration:none;display:flex;gap:8px;align-items:center}
+.dots{display:inline-flex}.dots i{width:12px;height:12px;border-radius:50%;margin-left:-4px;mix-blend-mode:multiply}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:500}
+nav a:hover,nav a:focus-visible{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:8px;border:0;font:600 16px "Work Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.wa{background:var(--wa);color:#fff}.btn.ink{background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px;align-items:center}
+.hero p{font-size:17px;color:var(--mute);max-width:46ch;margin:16px 0 22px}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
-.stack{position:relative;width:100%;aspect-ratio:11/8}
-.stack svg{position:absolute;inset:0;width:100%;height:100%}
-.proj{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px;align-items:center;padding:36px 0;border-top:1px solid var(--line)}
-.proj:nth-child(even) .shot{order:2}
-.shot{background:var(--soft);border-radius:12px;overflow:hidden;aspect-ratio:16/10;position:relative}
-.shot svg{position:absolute;inset:0;width:100%;height:100%}
-.shot .desk{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
-.shot .phone{position:absolute;right:4%;bottom:4%;width:22%;border-radius:10px;border:3px solid var(--ink);box-shadow:0 8px 24px rgba(0,0,0,.35)}
-.kind{font-size:14px;font-weight:600;color:var(--red2);margin:0 0 6px}
-.proj p{margin:10px 0;color:var(--mute);max-width:52ch}
-.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;padding:0;list-style:none}
-.tags li{font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:20px;white-space:nowrap}
-.done{margin:12px 0 0;padding-left:18px;color:var(--ink)}.done li{margin-bottom:4px}
-.note{font-size:13px;color:var(--mute)}
-.svc{background:var(--ink);color:var(--bg)}
-.svc .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
-.svc .card{border:1px solid color-mix(in srgb,var(--bg) 25%,transparent);border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:8px}
-.price{font:800 34px "Sofia Sans Condensed",sans-serif;color:var(--red);white-space:nowrap}
-.svc p{margin:0;opacity:.8;font-size:15px}
-.contact{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
-.mail{font:800 clamp(26px,4vw,40px) "Sofia Sans Condensed",sans-serif;overflow-wrap:anywhere}
-footer{font-size:14px;color:var(--mute);border-top:1px solid var(--line)}
-@media(max-width:820px){.top,.proj{grid-template-columns:minmax(0,1fr)}.proj:nth-child(even) .shot{order:0}}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;font-size:15px;color:var(--mute)}
+.facts strong{display:block;font:400 26px Anton,sans-serif;color:var(--ink)}
+.shirt{width:100%;height:auto;display:block}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--soft);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card svg{width:52px;height:52px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.quote{background:var(--ink);color:var(--bg)}
+.qgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:start}
+.quote p{opacity:.8;max-width:48ch}
+form{background:var(--bg);color:var(--ink);border-radius:12px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+input,select,textarea{width:100%;min-height:46px;font:16px "Work Sans",sans-serif;padding:9px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.hint{font-size:13px;color:var(--mute);margin:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:20px}
+.tile{aspect-ratio:1;border-radius:10px;overflow:hidden;position:relative;background:var(--soft)}
+.tile svg{position:absolute;inset:0;width:100%;height:100%}
+.tile span{position:absolute;left:10px;bottom:10px;background:var(--bg);font-size:14px;font-weight:600;padding:4px 10px;border-radius:20px}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.dl{display:grid;gap:14px;font-size:17px}.dl b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.map{background:var(--soft);border-radius:12px;min-height:260px;position:relative;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;z-index:6;border-radius:30px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.demo{background:var(--y);color:#141414;text-align:center;font-size:14px;font-weight:600;padding:8px 16px}
+@media(max-width:860px){.hero,.qgrid,.visit{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav{display:none}form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<div class="demo">Prueba de página para Justo Serigrafía, hecha por Diego. Las fotos son ilustraciones de ejemplo.</div>
+<header><div class="bar">
+  <a class="logo" href="#inicio"><span class="dots"><i style="background:var(--c)"></i><i style="background:var(--m)"></i><i style="background:var(--y)"></i></span>JUSTO SERIGRAFÍA</a>
+  <nav><a href="#servicios">Servicios</a><a href="#cotiza">Cotiza</a><a href="#trabajos">Trabajos</a><a href="#visitanos">Visítanos</a></nav>
+</div></header>
 
-<section class="band"><div class="wrap top">
+<section class="band" id="inicio"><div class="wrap hero">
   <div>
-    <h1>Páginas, sistemas y automatización para negocios de Monterrey</h1>
-    <p class="lead">Soy Diego Salas, desarrollador de software. Hago páginas que reciben pedidos por WhatsApp, sistemas a la medida y modelos de machine learning para empresas.</p>
-    <div class="cta"><a class="btn fill" href="#contacto">Cotizar un proyecto</a><a class="btn" href="#proyectos">Ver proyectos</a></div>
+    <h1>Serigrafía y bordado en el Centro de Monterrey</h1>
+    <p>Playeras para eventos, uniformes, gorras bordadas y artículos promocionales. Mándanos tu diseño por WhatsApp y te damos precio.</p>
+    <div class="cta"><a class="btn wa" id="waHero" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a><a class="btn ghost" href="#cotiza">Armar mi pedido</a></div>
+    <div class="facts"><div><strong>Centro</strong>Ruperto Martínez 636 Ote.</div><div><strong>Mayoreo</strong>y pedidos pequeños</div></div>
   </div>
-  <div class="stack" aria-hidden="true">
-    <svg viewBox="0 0 440 320">
-      <g transform="translate(150 6)"><rect width="280" height="186" rx="10" fill="var(--soft)" stroke="var(--line)"/><rect width="280" height="22" rx="10" fill="var(--line)"/><circle cx="14" cy="11" r="4" fill="var(--red)"/>
-        <polyline points="20,150 70,120 120,128 170,82 220,96 260,52" fill="none" stroke="var(--ink)" stroke-width="3"/>
-        <path d="M20 140 L70 104 L120 110 L170 64 L220 76 L260 32 L260 72 L220 116 L170 100 L120 146 L70 136 L20 160Z" fill="var(--red)" opacity=".22"/></g>
-      <g transform="translate(10 70)"><rect width="250" height="176" rx="10" fill="var(--bg)" stroke="var(--line)"/><rect width="250" height="22" rx="10" fill="var(--line)"/><circle cx="14" cy="11" r="4" fill="var(--red)"/>
-        <g fill="var(--soft)"><rect x="14" y="36" width="104" height="60" rx="6"/><rect x="132" y="36" width="104" height="60" rx="6"/><rect x="14" y="106" width="104" height="60" rx="6"/><rect x="132" y="106" width="104" height="60" rx="6"/></g>
-        <g fill="var(--red)"><circle cx="40" cy="62" r="16"/><circle cx="158" cy="62" r="16"/><circle cx="40" cy="132" r="16"/><circle cx="158" cy="132" r="16"/></g></g>
-      <g transform="translate(220 170)"><rect width="200" height="140" rx="10" fill="var(--ink)"/><g fill="var(--bg)" opacity=".9"><rect x="16" y="24" width="150" height="14" rx="3"/><rect x="16" y="50" width="110" height="14" rx="3"/><rect x="16" y="76" width="168" height="14" rx="3" fill="var(--red)"/><rect x="16" y="102" width="90" height="14" rx="3"/></g></g>
-    </svg>
+  <svg class="shirt" viewBox="0 0 460 420" role="img" aria-label="Playera impresa en tres tintas de serigrafía">
+    <rect x="18" y="14" width="424" height="392" rx="10" fill="none" stroke="var(--line)" stroke-width="14"/>
+    <path d="M150 70 L200 52 Q230 78 260 52 L310 70 L378 120 L350 168 L318 150 L318 360 L142 360 L142 150 L110 168 L82 120Z" fill="#fff" stroke="#d9d6cf" stroke-width="2"/>
+    <path d="M200 52 Q230 78 260 52" fill="none" stroke="#d9d6cf" stroke-width="6"/>
+    <g style="mix-blend-mode:multiply">
+      <circle cx="214" cy="212" r="54" fill="var(--c)"/>
+      <circle cx="248" cy="212" r="54" fill="var(--m)" opacity=".95"/>
+      <circle cx="231" cy="242" r="54" fill="var(--y)" opacity=".95"/>
+    </g>
+    <text x="230" y="318" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#141414">TU DISEÑO AQUÍ</text>
+    <rect x="96" y="380" width="268" height="12" rx="6" fill="var(--ink)" opacity=".85"/>
+  </svg>
+</div></section>
+
+<section class="band" id="servicios" style="background:var(--soft)"><div class="wrap">
+  <h2>Lo que hacemos</h2>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band quote" id="cotiza"><div class="wrap qgrid">
+  <div>
+    <h2>Arma tu pedido y te cotizamos</h2>
+    <p>Llena lo que sepas y toca el botón. Se abre WhatsApp con tu pedido ya escrito; ahí mismo nos mandas tu logo o diseño.</p>
   </div>
+  <form id="f" novalidate>
+    <div><label for="prod">Producto</label><select id="prod"><option>Playeras</option><option>Playeras tipo polo</option><option>Sudaderas</option><option>Gorras bordadas</option><option>Uniformes</option><option>Bolsas o promocionales</option></select></div>
+    <div><label for="tec">Técnica</label><select id="tec"><option>Serigrafía</option><option>Bordado</option><option>No sé, recomiéndenme</option></select></div>
+    <div><label for="qty">Cantidad de piezas</label><input id="qty" type="number" min="1" inputmode="numeric" value="25"></div>
+    <div><label for="col">Colores del diseño</label><select id="col"><option>1 color</option><option>2 colores</option><option>3 colores</option><option>4 o más</option><option>No sé</option></select></div>
+    <div><label for="date">¿Para cuándo lo ocupas?</label><input id="date" type="date"></div>
+    <div><label for="name">Tu nombre</label><input id="name" autocomplete="name"></div>
+    <div class="full"><label for="notes">Detalles (opcional)</label><textarea id="notes" placeholder="Ej. playeras blancas, logo al frente y nombre en la espalda"></textarea></div>
+    <div class="full"><a class="btn wa" id="send" href="#" target="_blank" rel="noopener" style="width:100%">Enviar pedido por WhatsApp</a><p class="hint" style="margin-top:8px">El precio final depende de la prenda, la cantidad y los colores.</p></div>
+  </form>
 </div></section>
 
-<section class="band" id="proyectos" style="padding-top:0"><div class="wrap">
-  <h2>Proyectos</h2>
-  <div id="list"></div>
+<section class="band" id="trabajos"><div class="wrap">
+  <h2>Trabajos recientes</h2>
+  <p class="hint" style="margin-top:6px">Aquí van las fotos reales de sus trabajos.</p>
+  <div class="gal" id="gal"></div>
 </div></section>
 
-<section class="band svc"><div class="wrap">
-  <h2>Servicios y precios de lanzamiento</h2>
-  <div class="grid" id="svc"></div>
-  <p style="margin-top:18px;opacity:.75;font-size:14px">Antes de cobrar, preparo una prueba gratis con la información del negocio. Al aprobarla se paga 50% de anticipo y 50% al entregar. El mantenimiento es mensual y sin plazo forzoso.</p>
+<section class="band" id="visitanos" style="background:var(--soft)"><div class="wrap visit">
+  <div>
+    <h2>Visítanos</h2>
+    <div class="dl" style="margin-top:18px">
+      <div><b>Dirección</b>Ruperto Martínez 636 Ote., entre Zaragoza y Zuazua, Centro, Monterrey, N.L.</div>
+      <div><b>WhatsApp y celular</b><span id="cel"></span></div>
+      <div><b>Teléfono</b>81 8342 3147</div>
+      <div><b>Horario</b>Por confirmar con el negocio</div>
+    </div>
+    <div class="cta" style="margin-top:20px"><a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=Ruperto+Mart%C3%ADnez+636+Ote+Centro+Monterrey" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div class="map" aria-hidden="true"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+    <g stroke="var(--line)" stroke-width="16" fill="none"><path d="M0 70H400M0 150H400M0 225H400M90 0V260M210 0V260M320 0V260"/></g>
+    <text x="10" y="64" font-size="12" fill="var(--mute)" font-family="Work Sans">Ruperto Martínez</text>
+    <text x="96" y="250" font-size="12" fill="var(--mute)" font-family="Work Sans">Zaragoza</text>
+    <text x="216" y="250" font-size="12" fill="var(--mute)" font-family="Work Sans">Zuazua</text>
+    <g transform="translate(150 70)"><path d="M0 0C-22-22-22-50 0-54C22-50 22-22 0 0Z" fill="var(--m)"/><circle cy="-34" r="8" fill="#fff"/></g>
+  </svg></div>
 </div></section>
 
-<section class="band" id="contacto"><div class="wrap contact">
-  <div><h2>¿Tienes un proyecto?</h2><p class="lead" style="margin:10px 0 0">Escríbeme y te respondo el mismo día con una propuesta.</p></div>
-  <div><div class="mail">diego.salasgv@gmail.com</div><p class="note">Copia la dirección o escríbeme desde tu correo.</p></div>
-</div></section>
-
-<footer class="band" style="padding-block:20px"><div class="wrap" style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap"><span>Diego Salas · Desarrollador de software · Monterrey, N.L.</span><a href="https://github.com/Hansolillo" target="_blank" rel="noopener">GitHub: Hansolillo</a></div></footer>
+<footer class="band"><div class="wrap"><span>© <span id="yr"></span> Justo Serigrafía · Monterrey, N.L.</span><span>Página de prueba hecha por Diego</span></div></footer>
+<a class="btn wa float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">WhatsApp</a>
 
 <script>
 {
-const frame=inner=>`<svg viewBox="0 0 320 200" aria-hidden="true"><rect x="16" y="14" width="288" height="176" rx="10" fill="var(--bg)" stroke="var(--line)"/><rect x="16" y="14" width="288" height="20" rx="10" fill="var(--line)"/><circle cx="30" cy="24" r="4" fill="var(--red)"/>${inner}</svg>`;
-const SHOTS={
- quant:`<svg viewBox="0 0 320 200" role="img" aria-label="Correlación de Spearman en meses de prueba: magnitud en desarrollo +0.337, magnitud en holdout +0.306, dirección en desarrollo +0.016"><rect width="320" height="200" fill="var(--soft)"/><text x="20" y="30" font-size="12" font-weight="600" fill="var(--ink)" font-family="Instrument Sans,sans-serif">Correlación en meses de prueba (Spearman)</text>${[["Volatilidad · 18 meses de prueba",.337,"var(--ink)"],["Volatilidad · 6 meses reservados",.306,"var(--red)"],["Dirección · 18 meses de prueba",.016,"var(--mute)"]].map(([t,v,c],i)=>`<text x="20" y="${62+i*44}" font-size="10.5" fill="var(--mute)" font-family="Instrument Sans,sans-serif">${t}</text><rect x="20" y="${68+i*44}" width="${Math.max(2,v/0.4*230)}" height="14" rx="3" fill="${c}"/><text x="${28+Math.max(2,v/0.4*230)}" y="${79+i*44}" font-size="11" font-weight="600" fill="var(--ink)" font-family="Instrument Sans,sans-serif">+${v.toFixed(3)}</text>`).join("")}</svg>`,
- pizza:frame(`<rect x="30" y="44" width="260" height="34" rx="6" fill="var(--ink)"/><rect x="42" y="56" width="120" height="10" rx="3" fill="var(--bg)"/>
-   ${[0,1,2].map(i=>`<g transform="translate(${30+i*88} 88)"><rect width="80" height="88" rx="6" fill="var(--soft)"/><circle cx="40" cy="32" r="20" fill="var(--red)"/><rect x="10" y="60" width="60" height="7" rx="3" fill="var(--line)"/><rect x="10" y="72" width="36" height="7" rx="3" fill="var(--red)" opacity=".6"/></g>`).join("")}`),
-pos:frame(`<g transform="translate(30 46)"><rect width="170" height="128" rx="6" fill="var(--soft)"/>${[0,1,2,3].map(i=>`<g transform="translate(${10+(i%2)*80} ${10+Math.floor(i/2)*58})"><rect width="72" height="50" rx="5" fill="var(--bg)" stroke="var(--line)"/><rect x="8" y="8" width="34" height="7" rx="2" fill="var(--ink)" opacity=".7"/><rect x="8" y="22" width="56" height="5" rx="2" fill="var(--line)"/><rect x="8" y="32" width="40" height="5" rx="2" fill="var(--line)"/><circle cx="62" cy="12" r="4" fill="${i==1?"var(--red)":"var(--ink)"}" opacity="${i==1?1:.3}"/></g>`).join("")}</g>
-   <g transform="translate(212 46)"><path d="M0 0H78V120L71 126L64 120L57 126L50 120L43 126L36 120L29 126L22 120L15 126L8 120L0 126Z" fill="var(--bg)" stroke="var(--line)"/>${[0,1,2,3,4].map(i=>`<rect x="8" y="${12+i*14}" width="${[40,52,34,46,30][i]}" height="5" rx="2" fill="var(--line)"/><rect x="58" y="${12+i*14}" width="12" height="5" rx="2" fill="var(--line)"/>`).join("")}<rect x="8" y="94" width="62" height="8" rx="2" fill="var(--red)"/></g>`),
- ml:frame(`<g transform="translate(32 46)"><rect width="110" height="128" rx="6" fill="var(--soft)"/>${[0,1,2,3,4,5].map(i=>`<rect x="10" y="${12+i*19}" width="${40+(i*23)%50}" height="8" rx="3" fill="var(--line)"/><rect x="86" y="${10+i*19}" width="16" height="12" rx="3" fill="var(--bg)" stroke="var(--line)"/>`).join("")}</g>
-   <g transform="translate(154 46)"><rect width="136" height="128" rx="6" fill="var(--soft)"/><path d="M12 100 L40 80 L68 86 L96 50 L124 40 L124 66 L96 74 L68 108 L40 102 L12 118Z" fill="var(--red)" opacity=".25"/><polyline points="12,109 40,91 68,97 96,62 124,53" fill="none" stroke="var(--ink)" stroke-width="2.5"/>${[[40,91],[96,62]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="3.5" fill="var(--red)"/>`).join("")}</g>`),
- super:frame(`${["Arroz 1 kg","Leche 1 L","Huevo 18 pz","Aceite 1 L"].map((t,i)=>`<g transform="translate(32 ${50+i*32})"><rect width="100" height="10" y="4" rx="3" fill="var(--line)"/>${[0,1,2].map(j=>`<rect x="${112+j*0}" y="${j*7}" width="${[120,96,140,108][(i+j)%4]}" height="5" rx="2" fill="${j===1?"var(--red)":"var(--ink)"}" opacity="${j===1?1:.25}"/>`).join("")}</g>`).join("")}`),
- autos:frame(`<path d="M30 140 L80 100 L110 120 L160 70 L200 110 L240 90 L290 120 L290 176 L30 176Z" fill="var(--soft)"/><g transform="translate(96 118)"><path d="M6 36 Q6 26 18 24 L40 22 Q52 8 74 8 L94 8 Q110 9 122 22 L128 24 Q134 26 134 34 L134 40 L6 40Z" fill="var(--red)"/><circle cx="34" cy="40" r="11" fill="var(--ink)"/><circle cx="106" cy="40" r="11" fill="var(--ink)"/></g><rect x="200" y="46" width="80" height="22" rx="4" fill="var(--ink)"/><rect x="210" y="54" width="60" height="6" rx="2" fill="var(--bg)"/>`),
- escuela:frame(`<rect x="30" y="44" width="260" height="20" rx="4" fill="var(--ink)" opacity=".85"/>${[0,1,2,3,4].map(i=>`<rect x="30" y="${72+i*20}" width="260" height="16" rx="3" fill="${i%2?"var(--soft)":"var(--bg)"}" stroke="var(--line)"/><rect x="40" y="${77+i*20}" width="70" height="6" rx="2" fill="var(--line)"/><rect x="230" y="${77+i*20}" width="44" height="6" rx="2" fill="var(--red)" opacity=".5"/>`).join("")}`)
-};
-const P=[
- {sec:"neg",s:"pos",img:"pos.webp",phone:"pos_ticket.webp",alt:"Pantalla de caja del punto de venta con una comanda abierta y el ticket impreso",k:"Cliente · Pizzería en Monterrey",t:"Sistema de gestión para restaurante",d:"Punto de venta para reemplazar las comandas en papel. El cajero levanta el pedido, la comanda pasa digital a la pantalla de cocina con su folio, se imprime el ticket y al final del turno se hace el corte de caja por método de pago.",done:["Pantalla de cocina con estados: nuevo, en preparación y listo","Inventario de 67 insumos con entradas, ajustes y mermas","Corte de caja por turno, reportes y exportación a CSV","Folio interno consecutivo, también para pedidos de apps de reparto"],tags:["JavaScript","Node.js","IndexedDB"],n:"En desarrollo para el cliente. Capturas con pedidos de ejemplo.",extra:"pos_cocina.webp"},
- {sec:"tec",s:"ml",img:"viakable.webp",fit:"contain",alt:"Pantalla del modelo predictivo: 49 experimentos de entrenamiento, procesos gaussianos, 7 propiedades predichas, datos en MySQL",k:"Estancia de investigación · Empresa de manufactura",t:"Sistema de predicción para formulaciones industriales",d:"App de escritorio conectada a la base de datos de la empresa. Con un modelo de machine learning predice siete propiedades de una fórmula a partir de sus 18 materias primas, con su margen de incertidumbre y su costo por kilo, antes de ir al laboratorio.",done:["Reentrenamiento del modelo desde la app, con respaldo automático del anterior","Importación del historial de fórmulas desde CSV"],tags:["Python","Machine learning","BoTorch / GPyTorch","MySQL","Flet"],n:"La marca de la empresa está difuminada y no se muestran datos de fórmulas por confidencialidad."},
-{sec:"neg",s:"super",img:"cuentitas.webp",phone:"cuentitas_movil.webp",alt:"App Cuentitas en computadora y celular",k:"Proyecto propio · App publicada",t:"Cuentitas: control de gastos personal",d:"App web instalable en el celular para registrar gastos por día y categoría, poner límites de presupuesto y ver cuánto queda disponible. Convierte entre pesos y euros con el tipo de cambio del día.",done:["Funciona sin internet y se instala como app","Los datos se guardan en el propio teléfono"],tags:["JavaScript","PWA","API de tipo de cambio"],n:"Datos de ejemplo en las capturas.",links:[["Abrir la app","https://hansolillo.github.io/Cuentitas/"],["Ver código","https://github.com/Hansolillo/Cuentitas"]]},
-  {sec:"tec",s:"quant",k:"Proyecto personal · Investigación",t:"Investigación cuantitativa con machine learning",d:"Pruebo si un modelo puede anticipar movimientos de 10 criptomonedas con velas de 15 minutos, con método científico: cada experimento se preregistra antes de ver resultados, se valida mes a mes (walk-forward) y se confirma con 6 meses reservados que no se usaron para elegir el modelo.",done:["El modelo de volatilidad sí generalizó a los meses reservados (6/6 meses con correlación positiva)","La dirección del precio no mostró señal estable, y está documentado así: los resultados negativos también se reportan","Cinco experimentos preregistrados, con pruebas contra fugas de información del futuro"],tags:["Python","pandas","scikit-learn","AWS EC2"],n:"Proyecto de investigación, no un sistema que opere dinero. Código privado."},
- {sec:"tec",s:"escuela",img:"escuela.webp",alt:"Detalle de un estudiante con sus correos, teléfonos y direcciones",k:"Proyecto escolar",t:"Sistema de control de estudiantes",d:"Aplicación web para dar de alta estudiantes y administrar sus correos, teléfonos y direcciones, con búsqueda por nombre, apellido o correo.",done:["Base de datos relacional diseñada desde cero, con llaves foráneas y borrado en cascada","Altas, consultas, edición y eliminación de cada dato"],tags:["Python","Django","MySQL","Bootstrap"],n:"Capturas con estudiantes de ejemplo.",extra:"escuela_diagrama.webp",extraAlt:"Diagrama de la base de datos: student, email, phone y address",links:[["Ver código","https://github.com/Hansolillo/control-estudiantes-django"]]}
+const WA="528124056513";
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const $=id=>document.getElementById(id);
+const icon=(a,b)=>`<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="20" cy="24" r="14" fill="${a}" style="mix-blend-mode:multiply"/><circle cx="32" cy="28" r="14" fill="${b}" style="mix-blend-mode:multiply"/></svg>`;
+const SVC=[
+ ["Serigrafía en playeras","Para eventos, equipos, empresas y marcas propias. Colores firmes que aguantan las lavadas.","var(--c)","var(--m)"],
+ ["Bordado","Gorras, polos y uniformes con tu logo bordado. Se ve formal y dura años.","var(--m)","var(--y)"],
+ ["Uniformes para empresas","Playeras, polos y sudaderas con el logo de tu negocio para todo tu equipo.","var(--y)","var(--c)"],
+ ["Promocionales","Bolsas, termos y artículos con tu marca para regalar a tus clientes.","var(--c)","var(--y)"]
 ];
-const tagEsc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const card=p=>`<article class="proj"><div class="shot">${p.img?`<img class="desk" style="${p.fit?"object-fit:contain;background:#f4f4f4":""}" src="${p.img}" alt="${p.alt}" loading="lazy">${p.phone?`<img class="phone" src="${p.phone}" alt="" loading="lazy">`:""}`:SHOTS[p.s]}</div><div>
-  <p class="kind">${p.k}</p><h3>${p.t}</h3><p>${p.d}</p>
-  <ul class="done">${p.done.map(x=>`<li>${x}</li>`).join("")}</ul>
-  <ul class="tags">${p.tags.map(x=>`<li>${tagEsc(x)}</li>`).join("")}</ul>
-  ${p.links?`<p class="cta" style="margin-top:14px">${p.links.map(([t,u])=>`<a class="btn" href="${u}" target="_blank" rel="noopener">${t}</a>`).join("")}</p>`:""}
-  ${p.extra?`<img src="${p.extra}" alt="${p.extraAlt||"Pantalla de cocina con tres comandas"}" loading="lazy" style="width:100%;border-radius:8px;border:1px solid var(--line);margin-top:14px">`:""}${p.n?`<p class="note">${p.n}</p>`:""}</div></article>`;
-const SEC=[["neg","Para negocios","Sistemas y apps que resuelven la operación diaria."],["tec","Proyectos técnicos","Datos, machine learning y sistemas a la medida."]];
-document.getElementById("list").innerHTML=SEC.map(([id,t,d])=>`<h3 style="margin:40px 0 4px;font-size:30px">${t}</h3><p class="note" style="margin:0 0 8px;font-size:15px">${d}</p>`+P.filter(p=>p.sec===id).map(card).join("")).join("");
-const S=[
- ["Página web con catálogo","$3,500","+ $350 al mes","Menú, productos o inventario con fotos, botón de WhatsApp, horarios y ubicación."],
- ["Página de citas","$4,500","+ $350 al mes","El cliente elige servicio, día y hora, y la cita te llega lista."],
- ["Automatización","desde $4,000","+ $350 al mes","Recordatorios a clientes, cotizaciones con formato y reportes desde tus datos."],
- ["Sistemas y machine learning","A cotizar","según alcance","Sistemas a la medida con base de datos y modelos de predicción para empresas."]
-];
-document.getElementById("svc").innerHTML=S.map(s=>`<div class="card"><h3 style="font-size:24px">${s[0]}</h3><div class="price">${s[1]}</div><div style="font-size:14px;opacity:.7">${s[2]}</div><p>${s[3]}</p></div>`).join("");
+$("svc").innerHTML=SVC.map(s=>`<div class="card">${icon(s[2],s[3])}<h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+const GAL=[["Playeras de evento","var(--c)"],["Gorras bordadas","var(--m)"],["Uniformes","var(--y)"],["Sudaderas","var(--c)"],["Polos con logo","var(--m)"],["Promocionales","var(--y)"]];
+$("gal").innerHTML=GAL.map(([t,c])=>`<div class="tile"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="var(--soft)"/><path d="M62 44L88 36Q100 48 112 36L138 44L168 68L154 92L138 84V170H62V84L46 92L32 68Z" fill="#fff" stroke="#d9d6cf"/><circle cx="100" cy="112" r="24" fill="${c}" style="mix-blend-mode:multiply"/></svg><span>${t}</span></div>`).join("");
+$("cel").textContent="81 2405 6513";
+$("yr").textContent=new Date().getFullYear();
+const hola=wa("Hola, vi su página y quiero cotizar un pedido.");
+$("waHero").href=hola;$("waFloat").href=hola;
+function build(){
+  const v=id=>$(id).value.trim();
+  const d=v("date")?new Date(v("date")+"T12:00").toLocaleDateString("es-MX",{day:"numeric",month:"long"}):"sin fecha definida";
+  let msg=`Hola, quiero cotizar:\n• ${v("prod")}, ${v("tec").toLowerCase()}\n• ${v("qty")||"?"} piezas\n• Diseño de ${v("col").toLowerCase()}\n• Para: ${d}`;
+  if(v("notes"))msg+=`\n• Detalles: ${v("notes")}`;
+  if(v("name"))msg+=`\nSoy ${v("name")}.`;
+  msg+="\nLes mando mi diseño por aquí.";
+  $("send").href=wa(msg);
+}
+$("f").addEventListener("input",build);$("f").addEventListener("change",build);
+$("f").addEventListener("submit",e=>{e.preventDefault();build()});
+build();
 }
 </script>
 </body>
