@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Justo Serigrafía</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: taller del Centro, directo y orgulloso de su oficio.
+   IDEA: una impresión de serigrafía: tintas planas que se enciman con registro un poco corrido.
+   PICTURE: playera grande impresa en tres tintas que se sobreponen, con marco de bastidor.
+   COLOUR and TYPE: papel blanco, tinta negra, cian, magenta y amarillo de serigrafía; Anton + Work Sans.
+   LAYOUT: barra, playera y título, servicios, cotizador por WhatsApp, trabajos, visítanos, pie. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf7,#121212);--ink:light-dark(#141414,#f2f0ea);--mute:light-dark(#5c5a55,#b0aea7);--line:light-dark(#e4e1da,#2e2d2a);--soft:light-dark(#f1eee7,#1c1b19);--c:#00a0dc;--m:#e2007a;--y:#ffd200;--wa:#1a8f4c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Work Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance;letter-spacing:.01em}
+h1{font-size:clamp(38px,6vw,52px)}h2{font-size:clamp(30px,4vw,40px)}h3{font-size:22px}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;flex-wrap:wrap;max-width:1180px;margin:0 auto;padding:10px max(5vw,16px)}
+.logo{font:400 26px Anton,sans-serif;text-decoration:none;display:flex;gap:8px;align-items:center}
+.dots{display:inline-flex}.dots i{width:12px;height:12px;border-radius:50%;margin-left:-4px;mix-blend-mode:multiply}
+nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+nav a{text-decoration:none;padding:10px 12px;border-radius:6px;font-weight:500}
+nav a:hover,nav a:focus-visible{background:var(--soft)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:8px;border:0;font:600 16px "Work Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.wa{background:var(--wa);color:#fff}.btn.ink{background:var(--ink);color:var(--bg)}
+.btn.ghost{background:transparent;border:2px solid var(--ink);color:var(--ink)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--m);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:32px;align-items:center}
+.hero p{font-size:17px;color:var(--mute);max-width:46ch;margin:16px 0 22px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.facts{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;font-size:15px;color:var(--mute)}
+.facts strong{display:block;font:400 26px Anton,sans-serif;color:var(--ink)}
+.shirt{width:100%;height:auto;display:block}
+.svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--soft);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.card svg{width:52px;height:52px}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.quote{background:var(--ink);color:var(--bg)}
+.qgrid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:40px;align-items:start}
+.quote p{opacity:.8;max-width:48ch}
+form{background:var(--bg);color:var(--ink);border-radius:12px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form .full{grid-column:1/-1}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+input,select,textarea{width:100%;min-height:46px;font:16px "Work Sans",sans-serif;padding:9px 12px;border:1.5px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.hint{font-size:13px;color:var(--mute);margin:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:20px}
+.tile{aspect-ratio:1;border-radius:10px;overflow:hidden;position:relative;background:var(--soft)}
+.tile svg{position:absolute;inset:0;width:100%;height:100%}
+.tile span{position:absolute;left:10px;bottom:10px;background:var(--bg);font-size:14px;font-weight:600;padding:4px 10px;border-radius:20px}
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px}
+.dl{display:grid;gap:14px;font-size:17px}.dl b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.map{background:var(--soft);border-radius:12px;min-height:260px;position:relative;overflow:hidden}
+.map svg{position:absolute;inset:0;width:100%;height:100%}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.float{position:fixed;right:16px;bottom:16px;z-index:6;border-radius:30px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.demo{background:var(--y);color:#141414;text-align:center;font-size:14px;font-weight:600;padding:8px 16px}
+@media(max-width:860px){.hero,.qgrid,.visit{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav{display:none}form{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="demo">Prueba de página para Justo Serigrafía, hecha por Diego. Las fotos son ilustraciones de ejemplo.</div>
+<header><div class="bar">
+  <a class="logo" href="#inicio"><span class="dots"><i style="background:var(--c)"></i><i style="background:var(--m)"></i><i style="background:var(--y)"></i></span>JUSTO SERIGRAFÍA</a>
+  <nav><a href="#servicios">Servicios</a><a href="#cotiza">Cotiza</a><a href="#trabajos">Trabajos</a><a href="#visitanos">Visítanos</a></nav>
+</div></header>
+
+<section class="band" id="inicio"><div class="wrap hero">
+  <div>
+    <h1>Serigrafía y bordado en el Centro de Monterrey</h1>
+    <p>Playeras para eventos, uniformes, gorras bordadas y artículos promocionales. Mándanos tu diseño por WhatsApp y te damos precio.</p>
+    <div class="cta"><a class="btn wa" id="waHero" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a><a class="btn ghost" href="#cotiza">Armar mi pedido</a></div>
+    <div class="facts"><div><strong>Centro</strong>Ruperto Martínez 636 Ote.</div><div><strong>Mayoreo</strong>y pedidos pequeños</div></div>
+  </div>
+  <svg class="shirt" viewBox="0 0 460 420" role="img" aria-label="Playera impresa en tres tintas de serigrafía">
+    <rect x="18" y="14" width="424" height="392" rx="10" fill="none" stroke="var(--line)" stroke-width="14"/>
+    <path d="M150 70 L200 52 Q230 78 260 52 L310 70 L378 120 L350 168 L318 150 L318 360 L142 360 L142 150 L110 168 L82 120Z" fill="#fff" stroke="#d9d6cf" stroke-width="2"/>
+    <path d="M200 52 Q230 78 260 52" fill="none" stroke="#d9d6cf" stroke-width="6"/>
+    <g style="mix-blend-mode:multiply">
+      <circle cx="214" cy="212" r="54" fill="var(--c)"/>
+      <circle cx="248" cy="212" r="54" fill="var(--m)" opacity=".95"/>
+      <circle cx="231" cy="242" r="54" fill="var(--y)" opacity=".95"/>
+    </g>
+    <text x="230" y="318" text-anchor="middle" font-family="Anton,Impact,sans-serif" font-size="30" fill="#141414">TU DISEÑO AQUÍ</text>
+    <rect x="96" y="380" width="268" height="12" rx="6" fill="var(--ink)" opacity=".85"/>
+  </svg>
+</div></section>
+
+<section class="band" id="servicios" style="background:var(--soft)"><div class="wrap">
+  <h2>Lo que hacemos</h2>
+  <div class="svc" id="svc"></div>
+</div></section>
+
+<section class="band quote" id="cotiza"><div class="wrap qgrid">
+  <div>
+    <h2>Arma tu pedido y te cotizamos</h2>
+    <p>Llena lo que sepas y toca el botón. Se abre WhatsApp con tu pedido ya escrito; ahí mismo nos mandas tu logo o diseño.</p>
+  </div>
+  <form id="f" novalidate>
+    <div><label for="prod">Producto</label><select id="prod"><option>Playeras</option><option>Playeras tipo polo</option><option>Sudaderas</option><option>Gorras bordadas</option><option>Uniformes</option><option>Bolsas o promocionales</option></select></div>
+    <div><label for="tec">Técnica</label><select id="tec"><option>Serigrafía</option><option>Bordado</option><option>No sé, recomiéndenme</option></select></div>
+    <div><label for="qty">Cantidad de piezas</label><input id="qty" type="number" min="1" inputmode="numeric" value="25"></div>
+    <div><label for="col">Colores del diseño</label><select id="col"><option>1 color</option><option>2 colores</option><option>3 colores</option><option>4 o más</option><option>No sé</option></select></div>
+    <div><label for="date">¿Para cuándo lo ocupas?</label><input id="date" type="date"></div>
+    <div><label for="name">Tu nombre</label><input id="name" autocomplete="name"></div>
+    <div class="full"><label for="notes">Detalles (opcional)</label><textarea id="notes" placeholder="Ej. playeras blancas, logo al frente y nombre en la espalda"></textarea></div>
+    <div class="full"><a class="btn wa" id="send" href="#" target="_blank" rel="noopener" style="width:100%">Enviar pedido por WhatsApp</a><p class="hint" style="margin-top:8px">El precio final depende de la prenda, la cantidad y los colores.</p></div>
+  </form>
+</div></section>
+
+<section class="band" id="trabajos"><div class="wrap">
+  <h2>Trabajos recientes</h2>
+  <p class="hint" style="margin-top:6px">Aquí van las fotos reales de sus trabajos.</p>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band" id="visitanos" style="background:var(--soft)"><div class="wrap visit">
+  <div>
+    <h2>Visítanos</h2>
+    <div class="dl" style="margin-top:18px">
+      <div><b>Dirección</b>Ruperto Martínez 636 Ote., entre Zaragoza y Zuazua, Centro, Monterrey, N.L.</div>
+      <div><b>WhatsApp y celular</b><span id="cel"></span></div>
+      <div><b>Teléfono</b>81 8342 3147</div>
+      <div><b>Horario</b>Por confirmar con el negocio</div>
+    </div>
+    <div class="cta" style="margin-top:20px"><a class="btn ink" href="https://www.google.com/maps/search/?api=1&query=Ruperto+Mart%C3%ADnez+636+Ote+Centro+Monterrey" target="_blank" rel="noopener">Cómo llegar</a></div>
+  </div>
+  <div class="map" aria-hidden="true"><svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice">
+    <g stroke="var(--line)" stroke-width="16" fill="none"><path d="M0 70H400M0 150H400M0 225H400M90 0V260M210 0V260M320 0V260"/></g>
+    <text x="10" y="64" font-size="12" fill="var(--mute)" font-family="Work Sans">Ruperto Martínez</text>
+    <text x="96" y="250" font-size="12" fill="var(--mute)" font-family="Work Sans">Zaragoza</text>
+    <text x="216" y="250" font-size="12" fill="var(--mute)" font-family="Work Sans">Zuazua</text>
+    <g transform="translate(150 70)"><path d="M0 0C-22-22-22-50 0-54C22-50 22-22 0 0Z" fill="var(--m)"/><circle cy="-34" r="8" fill="#fff"/></g>
+  </svg></div>
+</div></section>
+
+<footer class="band"><div class="wrap"><span>© <span id="yr"></span> Justo Serigrafía · Monterrey, N.L.</span><span>Página de prueba hecha por Diego</span></div></footer>
+<a class="btn wa float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">WhatsApp</a>
+
+<script>
+{
+const WA="528124056513";
+const wa=t=>"https://wa.me/"+WA+"?text="+encodeURIComponent(t);
+const $=id=>document.getElementById(id);
+const icon=(a,b)=>`<svg viewBox="0 0 52 52" aria-hidden="true"><circle cx="20" cy="24" r="14" fill="${a}" style="mix-blend-mode:multiply"/><circle cx="32" cy="28" r="14" fill="${b}" style="mix-blend-mode:multiply"/></svg>`;
+const SVC=[
+ ["Serigrafía en playeras","Para eventos, equipos, empresas y marcas propias. Colores firmes que aguantan las lavadas.","var(--c)","var(--m)"],
+ ["Bordado","Gorras, polos y uniformes con tu logo bordado. Se ve formal y dura años.","var(--m)","var(--y)"],
+ ["Uniformes para empresas","Playeras, polos y sudaderas con el logo de tu negocio para todo tu equipo.","var(--y)","var(--c)"],
+ ["Promocionales","Bolsas, termos y artículos con tu marca para regalar a tus clientes.","var(--c)","var(--y)"]
+];
+$("svc").innerHTML=SVC.map(s=>`<div class="card">${icon(s[2],s[3])}<h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("");
+const GAL=[["Playeras de evento","var(--c)"],["Gorras bordadas","var(--m)"],["Uniformes","var(--y)"],["Sudaderas","var(--c)"],["Polos con logo","var(--m)"],["Promocionales","var(--y)"]];
+$("gal").innerHTML=GAL.map(([t,c])=>`<div class="tile"><svg viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="var(--soft)"/><path d="M62 44L88 36Q100 48 112 36L138 44L168 68L154 92L138 84V170H62V84L46 92L32 68Z" fill="#fff" stroke="#d9d6cf"/><circle cx="100" cy="112" r="24" fill="${c}" style="mix-blend-mode:multiply"/></svg><span>${t}</span></div>`).join("");
+$("cel").textContent="81 2405 6513";
+$("yr").textContent=new Date().getFullYear();
+const hola=wa("Hola, vi su página y quiero cotizar un pedido.");
+$("waHero").href=hola;$("waFloat").href=hola;
+function build(){
+  const v=id=>$(id).value.trim();
+  const d=v("date")?new Date(v("date")+"T12:00").toLocaleDateString("es-MX",{day:"numeric",month:"long"}):"sin fecha definida";
+  let msg=`Hola, quiero cotizar:\n• ${v("prod")}, ${v("tec").toLowerCase()}\n• ${v("qty")||"?"} piezas\n• Diseño de ${v("col").toLowerCase()}\n• Para: ${d}`;
+  if(v("notes"))msg+=`\n• Detalles: ${v("notes")}`;
+  if(v("name"))msg+=`\nSoy ${v("name")}.`;
+  msg+="\nLes mando mi diseño por aquí.";
+  $("send").href=wa(msg);
+}
+$("f").addEventListener("input",build);$("f").addEventListener("change",build);
+$("f").addEventListener("submit",e=>{e.preventDefault();build()});
+build();
+}
+</script>
+</body>
+</html>
